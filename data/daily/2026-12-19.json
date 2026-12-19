@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-19",
+  "period": "daily",
+  "count": 6,
+  "projects": [
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 73684,
+      "forks": 7150,
+      "stars_period": 1184,
+      "matched_keywords": [
+        "agentic",
+        "claude"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 9
+    },
+    {
+      "name": "commaai/openpilot",
+      "owner": "commaai",
+      "repo": "openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "description_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars": 65882,
+      "forks": 11622,
+      "stars_period": 719,
+      "matched_keywords": [
+        "robotics"
+      ],
+      "tags": [
+        "robotics"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "owner": "google-gemini",
+      "repo": "gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description_zh": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 6639,
+      "forks": 681,
+      "stars_period": 718,
+      "matched_keywords": [
+        "agent",
+        "gemini"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 9
+    },
+    {
+      "name": "obra/superpowers",
+      "owner": "obra",
+      "repo": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description_en": "An agentic skills framework & software development methodology that works.",
+      "description_zh": "An agentic skills framework & software development methodology that works.",
+      "stars": 340511,
+      "forks": 30306,
+      "stars_period": 712,
+      "matched_keywords": [
+        "agentic"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 4192,
+      "forks": 286,
+      "stars_period": 677,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "owner": "NVIDIA",
+      "repo": "physicsnemo",
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "description_en": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "description_zh": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "stars": 3859,
+      "forks": 894,
+      "stars_period": 38,
+      "matched_keywords": [
+        "ai",
+        "training"
+      ],
+      "tags": [
+        "training"
+      ],
+      "relevance_score": 4
+    }
+  ]
+}
