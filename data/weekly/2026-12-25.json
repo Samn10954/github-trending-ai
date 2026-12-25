@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-25",
+  "period": "weekly",
+  "count": 9,
+  "projects": [
+    {
+      "name": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 12445,
+      "forks": 778,
+      "stars_period": 9476,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 75727,
+      "forks": 7328,
+      "stars_period": 3798,
+      "matched_keywords": [
+        "agentic",
+        "claude"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 9
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "owner": "sickn33",
+      "repo": "agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description_en": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description_zh": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 54943,
+      "forks": 7859,
+      "stars_period": 3231,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "ai",
+        "claude",
+        "gemini"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 15
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "owner": "HKUDS",
+      "repo": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description_zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 43511,
+      "forks": 6847,
+      "stars_period": 3183,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "NVIDIA/garak",
+      "owner": "NVIDIA",
+      "repo": "garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description_en": "the LLM vulnerability scanner",
+      "description_zh": "the LLM vulnerability scanner",
+      "stars": 13041,
+      "forks": 1927,
+      "stars_period": 2487,
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "owner": "google-gemini",
+      "repo": "gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description_zh": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 8079,
+      "forks": 799,
+      "stars_period": 2406,
+      "matched_keywords": [
+        "agent",
+        "gemini"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 9
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "owner": "0x4m4",
+      "repo": "hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "description_zh": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug boun...",
+      "stars": 16744,
+      "forks": 3396,
+      "stars_period": 2115,
+      "matched_keywords": [
+        "ai",
+        "claude",
+        "gpt"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "owner": "deepseek-ai",
+      "repo": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description_en": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description_zh": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars": 12720,
+      "forks": 1332,
+      "stars_period": 2094,
+      "matched_keywords": [
+        "ai",
+        "inference",
+        "training"
+      ],
+      "tags": [
+        "training"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "name": "commaai/openpilot",
+      "owner": "commaai",
+      "repo": "openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description_en": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "description_zh": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars": 66768,
+      "forks": 11712,
+      "stars_period": 1845,
+      "matched_keywords": [
+        "robotics"
+      ],
+      "tags": [
+        "robotics"
+      ],
+      "relevance_score": 3
+    }
+  ]
+}
