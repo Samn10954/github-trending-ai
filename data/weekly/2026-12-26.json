@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-26",
+  "period": "weekly",
+  "count": 10,
+  "projects": [
+    {
+      "name": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 13088,
+      "forks": 814,
+      "stars_period": 9306,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "owner": "HKUDS",
+      "repo": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description_zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 43764,
+      "forks": 6870,
+      "stars_period": 3482,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "owner": "sickn33",
+      "repo": "agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description_en": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description_zh": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 55085,
+      "forks": 7884,
+      "stars_period": 3351,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "ai",
+        "claude",
+        "gemini"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 15
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 75949,
+      "forks": 7339,
+      "stars_period": 2788,
+      "matched_keywords": [
+        "agentic",
+        "claude"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 9
+    },
+    {
+      "name": "NVIDIA/garak",
+      "owner": "NVIDIA",
+      "repo": "garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description_en": "the LLM vulnerability scanner",
+      "description_zh": "the LLM vulnerability scanner",
+      "stars": 13269,
+      "forks": 1944,
+      "stars_period": 2675,
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "owner": "deepseek-ai",
+      "repo": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description_en": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description_zh": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars": 12822,
+      "forks": 1344,
+      "stars_period": 2137,
+      "matched_keywords": [
+        "ai",
+        "inference",
+        "training"
+      ],
+      "tags": [
+        "training"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "owner": "google-gemini",
+      "repo": "gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description_en": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description_zh": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 8238,
+      "forks": 812,
+      "stars_period": 1810,
+      "matched_keywords": [
+        "agent",
+        "gemini"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 9
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "owner": "0x4m4",
+      "repo": "hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description_en": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "description_zh": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug boun...",
+      "stars": 16885,
+      "forks": 3417,
+      "stars_period": 1690,
+      "matched_keywords": [
+        "ai",
+        "claude",
+        "gpt"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "name": "1jehuang/jcode",
+      "owner": "1jehuang",
+      "repo": "jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "description_en": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "description_zh": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": 24112,
+      "forks": 2815,
+      "stars_period": 1435,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "Jakubantalik/transitions.dev",
+      "owner": "Jakubantalik",
+      "repo": "transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "description_en": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "description_zh": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "stars": 8071,
+      "forks": 375,
+      "stars_period": 1047,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    }
+  ]
+}
