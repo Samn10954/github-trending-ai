@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-27",
+  "period": "weekly",
+  "count": 7,
+  "projects": [
+    {
+      "name": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 13824,
+      "forks": 870,
+      "stars_period": 8807,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "owner": "HKUDS",
+      "repo": "Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description_en": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description_zh": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 44018,
+      "forks": 6911,
+      "stars_period": 3586,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "owner": "sickn33",
+      "repo": "agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description_en": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description_zh": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 55242,
+      "forks": 7911,
+      "stars_period": 3392,
+      "matched_keywords": [
+        "agent",
+        "agentic",
+        "ai",
+        "claude",
+        "gemini"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 15
+    },
+    {
+      "name": "NVIDIA/garak",
+      "owner": "NVIDIA",
+      "repo": "garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description_en": "the LLM vulnerability scanner",
+      "description_zh": "the LLM vulnerability scanner",
+      "stars": 13386,
+      "forks": 1961,
+      "stars_period": 2811,
+      "matched_keywords": [
+        "llm"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description_en": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_zh": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 76206,
+      "forks": 7358,
+      "stars_period": 2180,
+      "matched_keywords": [
+        "agentic",
+        "claude"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 9
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "owner": "deepseek-ai",
+      "repo": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description_en": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description_zh": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "stars": 12896,
+      "forks": 1350,
+      "stars_period": 2021,
+      "matched_keywords": [
+        "ai",
+        "inference",
+        "training"
+      ],
+      "tags": [
+        "training"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "name": "Jakubantalik/transitions.dev",
+      "owner": "Jakubantalik",
+      "repo": "transitions.dev",
+      "url": "https://github.com/Jakubantalik/transitions.dev",
+      "description_en": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "description_zh": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "stars": 8211,
+      "forks": 382,
+      "stars_period": 1165,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    }
+  ]
+}
