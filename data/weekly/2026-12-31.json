@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-31",
+  "period": "weekly",
+  "count": 7,
+  "projects": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description_en": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "Autonomous Hacking Agent for Red Team",
+      "stars": 32378,
+      "forks": 5692,
+      "stars_period": 8483,
+      "matched_keywords": [
+        "agent",
+        "autonomous"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 5
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "repo": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "description_zh": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 131385,
+      "forks": 11782,
+      "stars_period": 8092,
+      "matched_keywords": [
+        "agent",
+        "ai"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 11
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description_en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description_zh": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 15058,
+      "forks": 1207,
+      "stars_period": 7338,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 9
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "repo": "cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description_en": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_zh": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 16501,
+      "forks": 1060,
+      "stars_period": 5078,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "NVIDIA/NOCA",
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description_en": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "description_zh": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 15035,
+      "forks": 1370,
+      "stars_period": 4788,
+      "matched_keywords": [
+        "agent"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 3
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "repo": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "description_zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 89962,
+      "forks": 7241,
+      "stars_period": 3770,
+      "matched_keywords": [
+        "agentic",
+        "llm"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 6
+    },
+    {
+      "name": "anhao/ai-pose-gallery-zh",
+      "owner": "anhao",
+      "repo": "ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description_en": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "description_zh": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Q...",
+      "stars": 13463,
+      "forks": 3407,
+      "stars_period": 2377,
+      "matched_keywords": [
+        "ai",
+        "gemini",
+        "gpt"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "relevance_score": 10
+    }
+  ]
+}
