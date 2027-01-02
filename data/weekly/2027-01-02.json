@@ -1,0 +1,166 @@
+{
+  "date": "2027-01-02",
+  "period": "weekly",
+  "count": 8,
+  "projects": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description_en": "Autonomous Hacking Agent for Red Team",
+      "description_zh": "Autonomous Hacking Agent for Red Team",
+      "stars": 34433,
+      "forks": 6095,
+      "stars_period": 9949,
+      "matched_keywords": [
+        "agent",
+        "autonomous"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 5
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description_en": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+      "description_zh": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, C...",
+      "stars": 16809,
+      "forks": 1358,
+      "stars_period": 9273,
+      "matched_keywords": [
+        "agent",
+        "ai",
+        "claude"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 13
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "repo": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description_en": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "description_zh": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 132299,
+      "forks": 11878,
+      "stars_period": 8655,
+      "matched_keywords": [
+        "agent",
+        "ai"
+      ],
+      "tags": [
+        "agent"
+      ],
+      "relevance_score": 11
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "repo": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description_en": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "description_zh": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 91064,
+      "forks": 7313,
+      "stars_period": 5320,
+      "matched_keywords": [
+        "agentic",
+        "llm"
+      ],
+      "tags": [
+        "agent",
+        "llm"
+      ],
+      "relevance_score": 6
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "owner": "shinyobjectz",
+      "repo": "raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description_en": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "description_zh": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "stars": 10382,
+      "forks": 737,
+      "stars_period": 3557,
+      "matched_keywords": [
+        "ai",
+        "gpu"
+      ],
+      "tags": [
+        "training"
+      ],
+      "relevance_score": 4
+    },
+    {
+      "name": "anhao/ai-pose-gallery-zh",
+      "owner": "anhao",
+      "repo": "ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description_en": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "description_zh": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Q...",
+      "stars": 14050,
+      "forks": 3507,
+      "stars_period": 2851,
+      "matched_keywords": [
+        "ai",
+        "gemini",
+        "gpt"
+      ],
+      "tags": [
+        "llm"
+      ],
+      "relevance_score": 10
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "owner": "OpenBMB",
+      "repo": "VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "description_en": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "description_zh": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "stars": 47309,
+      "forks": 5338,
+      "stars_period": 2621,
+      "matched_keywords": [
+        "speech",
+        "tts",
+        "voice"
+      ],
+      "tags": [
+        "speech"
+      ],
+      "relevance_score": 6
+    },
+    {
+      "name": "NVIDIA/warp",
+      "owner": "NVIDIA",
+      "repo": "warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "description_en": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "description_zh": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "stars": 9105,
+      "forks": 903,
+      "stars_period": 1550,
+      "matched_keywords": [
+        "gpu",
+        "machine learning",
+        "robotics"
+      ],
+      "tags": [
+        "robotics",
+        "training"
+      ],
+      "relevance_score": 7
+    }
+  ]
+}
